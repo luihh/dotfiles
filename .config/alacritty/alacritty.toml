@@ -1,0 +1,10 @@
+general.import = [
+  "~/.config/alacritty/catppuccin-mocha.toml"
+]
+
+[window]
+opacity = 0.75
+
+[font]
+normal.family = "Cascadia Code NF"
+size = 12
