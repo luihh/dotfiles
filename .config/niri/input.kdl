@@ -7,6 +7,6 @@ input {
 
     mouse {
         accel-profile "flat"
-        accel-speed -0.78
+        accel-speed -0.75
     }
 }
