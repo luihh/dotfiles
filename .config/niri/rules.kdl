@@ -24,6 +24,11 @@ window-rule {
 }
 
 window-rule {
+	match app-id="flameshot"
+	open-floating true
+}
+
+window-rule {
 	match app-id="code"
 	open-maximized true
 }
