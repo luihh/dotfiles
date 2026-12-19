@@ -1,9 +1,9 @@
 binds {
+		F9 { spawn-sh "noctalia msg plugin amirfarzamnia/autoclicker:service all toggle \"-i 3000\""; }
+
     Mod+T hotkey-overlay-title="Open a Terminal: kitty" { spawn "kitty"; }
     Mod+E hotkey-overlay-title="File Manager: Nautilus" { spawn "nautilus"; }
     Mod+D hotkey-overlay-title="Run an Application Launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
-
-    F1 allow-inhibiting=false hotkey-overlay-title="Discord: Toggle Deafen" { spawn-sh "noctalia msg plugin mouizahmed/discord-voice-controls:bridge all toggle_deaf"; }
 
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.1+"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.1-"; }
@@ -102,7 +102,7 @@ binds {
 
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
 
-    Mod+Shift+E { quit; }
+    Mod+Shift+E { spawn-sh "noctalia msg panel-toggle session"; }
     Ctrl+Alt+Delete { quit; }
 
     Mod+Shift+P { power-off-monitors; }

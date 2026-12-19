@@ -11,4 +11,5 @@ overview {
 
 cursor {
     xcursor-theme "catppuccin-mocha-dark-cursors"
+    xcursor-size 24
 }
